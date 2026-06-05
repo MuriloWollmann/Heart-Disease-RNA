@@ -1,2 +1,4 @@
 # Heart-Disease-RNA
 Rede Neural Artificial capaz de prever a presença de doença cardíaca a partir de características clínicas dos pacientes
+
+Problemas cardiovasculares estão entre as principais causas de mortalidade no mundo. A identificação precoce de pacientes com risco de desenvolver doenças cardíacas pode auxiliar profissionais de saúde na tomada de decisões clínicas. Por isso, este trabalho tem como objetivo desenvolver uma Rede Neural Artificial do tipo Perceptron Multicamadas (MLP) para prever a presença de doença cardíaca a partir de características clínicas dos pacientes presentes no dataset Heart Disease. A proposta consiste em analisar os dados, aplicar técnicas de pré-processamento, treinar uma rede neural artificial e avaliar seu desempenho utilizando métricas de classificação como acurácia, precisão, recall, F1-score e matriz de confusão.
